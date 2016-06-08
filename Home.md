@@ -1,0 +1,1 @@
+Documentation available at [Puppet, Zabbix, PostgreSQL and pgpool-II Together - pg_monz Module](https://www.itenlight.com/blog/2016/06/02/Puppet%2C+Zabbix%2C+PostgreSQL+and+pgpool-II+Together+-+pg_monz+Module).
